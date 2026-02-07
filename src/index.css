@@ -1,0 +1,54 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #2e2457;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  background-color: rgb(57, 16, 133);
+  padding: 0.5em;
+  margin: 0.5em;
+  border-radius: 1rem;
+  box-shadow: 0 0 0.5em rgb(150, 105, 231);
+}
+
+.movie-details {
+  font-size: 1.2em;
+  line-height: 1.4;
+  background-color: rgb(57, 16, 133);
+  padding: 0.5em;
+  margin: 0.5em;
+  border-radius: 1rem;
+  box-shadow: 0 0 0.5em rgb(150, 105, 231);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 0 0.5em rgb(45, 1, 128);
+}
+
+.movie-details p {
+  background-color: rgb(33, 5, 83);
+  border-radius: 0.5rem;
+}
